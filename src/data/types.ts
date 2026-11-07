@@ -60,6 +60,27 @@ export type ExportFile = {
   compression?: 'gzip' | null;
   decodedBytes?: number | null;
   decodedSha256?: string | null;
+  derived?: boolean;
+};
+
+export type FormatAvailability = {
+  format: string;
+  label: string;
+  state: 'download' | 'unavailable' | 'planned';
+  origin?: 'provider' | 'provider-artifact' | 'derived' | 'archive' | 'provider-script';
+  publicPath?: string | null;
+  reason?: string;
+  followUp?: string;
+};
+
+export type RelatedDatabase = {
+  id: string;
+  kind: 'synthetic-companion';
+  label: string;
+  description: string;
+  databaseId: string;
+  local: { recordset: string; field: string };
+  remote: { recordset: string; field: string };
 };
 
 export type Database = {
@@ -78,11 +99,14 @@ export type Database = {
   queries: { title: string; description?: string; sql: string }[];
   schema: { contractVersion: number; database: { id: string; name: string }; source: Record<string, unknown>; tables: Recordset[]; sourceViews?: SourceView[] };
   schemaSha256: string;
+  formatAvailability: FormatAvailability[];
+  relatedDatabases: RelatedDatabase[];
   tables: Recordset[];
   exports: ExportFile[];
   exportByPublicPath: Record<string, ExportFile>;
   model: { modelspec?: string; hcl?: string };
   meaning: { file?: string };
+  graph: { href: string; path: string; sha256: string; meaningHref: string; diagnostics: string[]; concepts: MeaningConcept[] };
   ovdb: { url: string; deploymentUrl: string; discovery: string; recordsetPage: string | null; connection: string; available: boolean; readOnly: boolean; query: boolean };
 };
 
@@ -127,4 +151,10 @@ export type OVDBServer = {
   homepage: string;
   apiUrl: string;
   databases: { id: string; localId: string; serverDbBaseUrl: string; manifestUrl: string; apiUrl: string }[];
+};
+
+export type MeaningConcept = {
+  id: string; kind: string; label: string; description: string; extends?: string; valuesOf?: string;
+  definitionHref: string; definitionLabel: string;
+  bindings: { table: string; column?: string; role: string; note?: string }[];
 };

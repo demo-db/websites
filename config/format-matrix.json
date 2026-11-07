@@ -1,0 +1,383 @@
+{
+  "format": "demodb-format-matrix/v1",
+  "formats": [
+    "sqlite",
+    "postgresql",
+    "json",
+    "yaml",
+    "ingitdb",
+    "mysql",
+    "sqlserver",
+    "oracle"
+  ],
+  "labels": {
+    "sqlite": "SQLite",
+    "postgresql": "PostgreSQL script",
+    "json": "JSON",
+    "yaml": "YAML",
+    "ingitdb": "inGitDB archive",
+    "mysql": "MySQL script",
+    "sqlserver": "SQL Server script",
+    "oracle": "Oracle script"
+  },
+  "baseline": {
+    "commit": "25946a8",
+    "verifiedLive": "2026-10-16",
+    "datasets": {
+      "chinook": {
+        "sqlite": "served",
+        "postgresql": "served",
+        "json": "served",
+        "yaml": "served",
+        "ingitdb": "GitHub link only",
+        "mysql": "served",
+        "sqlserver": "served",
+        "oracle": "missing"
+      },
+      "northwind": {
+        "sqlite": "served",
+        "postgresql": "Neon copy only",
+        "json": "per-table only",
+        "yaml": "missing",
+        "ingitdb": "GitHub link only",
+        "mysql": "missing",
+        "sqlserver": "missing",
+        "oracle": "missing"
+      },
+      "pubs": {
+        "sqlite": "served",
+        "postgresql": "Neon copy only",
+        "json": "per-table only",
+        "yaml": "missing",
+        "ingitdb": "GitHub link only",
+        "mysql": "missing",
+        "sqlserver": "missing",
+        "oracle": "missing"
+      },
+      "sakila": {
+        "sqlite": "served",
+        "postgresql": "Neon copy only",
+        "json": "per-table only",
+        "yaml": "missing",
+        "ingitdb": "GitHub link only",
+        "mysql": "missing",
+        "sqlserver": "missing",
+        "oracle": "missing"
+      },
+      "adventureworks": {
+        "sqlite": "served",
+        "postgresql": "Neon copy only",
+        "json": "per-table only",
+        "yaml": "missing",
+        "ingitdb": "GitHub link only",
+        "mysql": "missing",
+        "sqlserver": "missing",
+        "oracle": "missing"
+      },
+      "employees": {
+        "sqlite": "served",
+        "postgresql": "Neon copy only",
+        "json": "per-table only",
+        "yaml": "missing",
+        "ingitdb": "GitHub link only",
+        "mysql": "missing",
+        "sqlserver": "missing",
+        "oracle": "missing"
+      },
+      "shipping": {
+        "sqlite": "provider prepared, publication pending",
+        "postgresql": "missing",
+        "json": "per-table provider files only",
+        "yaml": "missing",
+        "ingitdb": "missing",
+        "mysql": "missing",
+        "sqlserver": "missing",
+        "oracle": "missing"
+      },
+      "shipping-logs": {
+        "sqlite": "missing",
+        "postgresql": "missing",
+        "json": "original JSONL files only",
+        "yaml": "missing",
+        "ingitdb": "provider archive prepared, publication pending",
+        "mysql": "missing",
+        "sqlserver": "missing",
+        "oracle": "missing"
+      }
+    }
+  },
+  "datasets": {
+    "chinook": {
+      "sqlite": {
+        "state": "download",
+        "origin": "provider"
+      },
+      "postgresql": {
+        "state": "download",
+        "origin": "provider"
+      },
+      "json": {
+        "state": "download",
+        "origin": "provider"
+      },
+      "yaml": {
+        "state": "download",
+        "origin": "provider"
+      },
+      "ingitdb": {
+        "state": "download",
+        "origin": "archive"
+      },
+      "mysql": {
+        "state": "download",
+        "origin": "provider-script"
+      },
+      "sqlserver": {
+        "state": "download",
+        "origin": "provider-script"
+      },
+      "oracle": {
+        "state": "download",
+        "origin": "provider-script"
+      }
+    },
+    "northwind": {
+      "sqlite": {
+        "state": "download",
+        "origin": "provider"
+      },
+      "postgresql": {
+        "state": "download",
+        "origin": "provider-artifact"
+      },
+      "json": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "yaml": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "ingitdb": {
+        "state": "download",
+        "origin": "archive"
+      },
+      "mysql": {
+        "state": "download",
+        "origin": "provider-script"
+      },
+      "sqlserver": {
+        "state": "download",
+        "origin": "provider-script"
+      },
+      "oracle": {
+        "state": "download",
+        "origin": "provider-script"
+      }
+    },
+    "pubs": {
+      "sqlite": {
+        "state": "download",
+        "origin": "provider"
+      },
+      "postgresql": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "json": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "yaml": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "ingitdb": {
+        "state": "download",
+        "origin": "archive"
+      },
+      "mysql": {
+        "state": "download",
+        "origin": "provider-script"
+      },
+      "sqlserver": {
+        "state": "download",
+        "origin": "provider-script"
+      },
+      "oracle": {
+        "state": "download",
+        "origin": "provider-script"
+      }
+    },
+    "sakila": {
+      "sqlite": {
+        "state": "download",
+        "origin": "provider"
+      },
+      "postgresql": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "json": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "yaml": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "ingitdb": {
+        "state": "download",
+        "origin": "archive"
+      },
+      "mysql": {
+        "state": "download",
+        "origin": "provider-script"
+      },
+      "sqlserver": {
+        "state": "download",
+        "origin": "provider-script"
+      },
+      "oracle": {
+        "state": "download",
+        "origin": "provider-script"
+      }
+    },
+    "adventureworks": {
+      "sqlite": {
+        "state": "download",
+        "origin": "provider"
+      },
+      "postgresql": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "json": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "yaml": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "ingitdb": {
+        "state": "download",
+        "origin": "archive"
+      },
+      "mysql": {
+        "state": "download",
+        "origin": "provider-script"
+      },
+      "sqlserver": {
+        "state": "download",
+        "origin": "provider-script"
+      },
+      "oracle": {
+        "state": "download",
+        "origin": "provider-script"
+      }
+    },
+    "employees": {
+      "sqlite": {
+        "state": "download",
+        "origin": "provider"
+      },
+      "postgresql": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "json": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "yaml": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "ingitdb": {
+        "state": "download",
+        "origin": "archive"
+      },
+      "mysql": {
+        "state": "download",
+        "origin": "provider-script"
+      },
+      "sqlserver": {
+        "state": "download",
+        "origin": "provider-script"
+      },
+      "oracle": {
+        "state": "download",
+        "origin": "provider-script"
+      }
+    },
+    "shipping": {
+      "sqlite": {
+        "state": "download",
+        "origin": "provider"
+      },
+      "postgresql": {
+        "state": "unavailable",
+        "reason": "The pinned Shipping provider has no verified PostgreSQL script for this SQLite schema."
+      },
+      "json": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "yaml": {
+        "state": "download",
+        "origin": "derived"
+      },
+      "ingitdb": {
+        "state": "unavailable",
+        "reason": "This SQLite provider does not publish a native inGitDB edition."
+      },
+      "mysql": {
+        "state": "unavailable",
+        "reason": "No verified MySQL script has been generated for this provider."
+      },
+      "sqlserver": {
+        "state": "unavailable",
+        "reason": "No verified SQL Server script has been generated for this provider."
+      },
+      "oracle": {
+        "state": "unavailable",
+        "reason": "No verified Oracle script has been generated for this provider."
+      }
+    },
+    "shipping-logs": {
+      "sqlite": {
+        "state": "unavailable",
+        "reason": "The original native inGitDB logs are not converted into a SQLite snapshot."
+      },
+      "postgresql": {
+        "state": "unavailable",
+        "reason": "The original native inGitDB logs are not converted into a PostgreSQL script."
+      },
+      "json": {
+        "state": "unavailable",
+        "reason": "Original JSONL files are published per collection; no rewritten database-wide JSON export is produced."
+      },
+      "yaml": {
+        "state": "unavailable",
+        "reason": "The original native inGitDB logs are not rewritten into a database-wide YAML export."
+      },
+      "ingitdb": {
+        "state": "download",
+        "origin": "provider"
+      },
+      "mysql": {
+        "state": "unavailable",
+        "reason": "The original native inGitDB logs are not converted into a MySQL script."
+      },
+      "sqlserver": {
+        "state": "unavailable",
+        "reason": "The original native inGitDB logs are not converted into a SQL Server script."
+      },
+      "oracle": {
+        "state": "unavailable",
+        "reason": "The original native inGitDB logs are not converted into an Oracle script."
+      }
+    }
+  }
+}

@@ -13,38 +13,83 @@
     {
       "id": "chinook",
       "repository": "https://github.com/demo-db/chinook",
-      "commit": "26e852cca00101f53a84ef8ee1f1ae389067f5cf",
+      "commit": "bbb0ff328199377f17d3f29aba9bf8d2a6565833",
       "contractSha256": "576b4ecb21bd3b263b7a3523b6a3c952c8388298eb0fa56a7950b42f63958272"
     },
     {
       "id": "northwind",
       "repository": "https://github.com/demo-db/northwind",
-      "commit": "e74726515c3833620b54b7a50d1d273276dd23c1",
+      "commit": "a0714f427b0ffcf938ac9d5a5192b69c624ab385",
       "contractSha256": "88a7e21b1ed16b27c3195c8ee10dc60ebef60fba6c70df6f9325d8e4adaaea22"
     },
     {
       "id": "pubs",
       "repository": "https://github.com/demo-db/pubs",
-      "commit": "6c06c5c7395b03ff1a02c2b1a21485add3e1b65b",
+      "commit": "6a62e1dcaa8bea891bd86a9b94793721fb4d75fe",
       "contractSha256": "32224efdbecd57962f32a0aad81653bbf5085788df69185be30b2c7c0910d659"
     },
     {
       "id": "sakila",
       "repository": "https://github.com/demo-db/sakila",
-      "commit": "cb9a81a8cbedcd8831737f281f888d5d584fae85",
+      "commit": "b6cc930ef820fd7032ca8b94a17a566088bf60a2",
       "contractSha256": "54b74e47ad29e4c1d68866e89add885ee833728f04c4d68c46c2486346882655"
     },
     {
       "id": "adventureworks",
       "repository": "https://github.com/demo-db/adventureworks",
-      "commit": "5028a27189b487d6fd8025fafc1307aada707fd2",
+      "commit": "7b718b80513e9f9afa158d4f69183f73b3ed4c8b",
       "contractSha256": "5b2cb733342ac9e848f2674090e0e534082d48111056ff4e6a3b6d4ef4f693e0"
     },
     {
       "id": "employees",
       "repository": "https://github.com/demo-db/employees",
-      "commit": "2069e26e8fdb60bdb16507f75569a579cf3da7cf",
-      "contractSha256": "83bc1f52480c1917451e726261fda83e4bdd5ea44ef81b90462f33a8a6234443"
+      "commit": "1693587fca1d0966d4ef74a149f7105965fe6b56",
+      "contractSha256": "83bc1f52480c1917451e726261fda83e4bdd5ea44ef81b90462f33a8a6234443",
+      "textReplacements": [
+        {
+          "from": "Employees (browser edition)",
+          "to": "Employees (reduced subset)"
+        },
+        {
+          "from": "browser-sized edition of",
+          "to": "reduced subset of"
+        },
+        {
+          "from": "Browser-sized subset of",
+          "to": "Reduced subset of"
+        },
+        {
+          "from": "for the browser edition",
+          "to": "for the reduced subset"
+        }
+      ]
+    },
+    {
+      "id": "shipping",
+      "repository": "https://github.com/demo-db/shipping",
+      "commit": "03a158c07bb726ac2c4ad7f524bddf696ac2e6bb",
+      "contractSha256": "eb296ddb128eba261a1946098b16f980bbeb693523312be10b2aa648192c8961"
+    },
+    {
+      "id": "shipping-logs",
+      "repository": "https://github.com/demo-db/shipping-logs",
+      "commit": "9322a1b42726166e136dc9d5181393a1ec70cc76",
+      "contractSha256": "52588fb98ff89e132e2242ceb9a27ed103181c70537b833030e1c53d273f7ee8"
+    }
+  ],
+  "comparisonFixtures": [
+    {
+      "databaseId": "chinook",
+      "repository": "https://github.com/demo-db/chinook",
+      "commit": "95d14a11256f8db512d5ecd7ea5be56e01d51781",
+      "manifestPath": "fixtures/compare/manifest.json",
+      "manifestSha256": "aa80280419d5e0e8bd99ae97574b5d91cbf4df6e560e536f8699f42ec175c887",
+      "fixtureId": "chinook-synthetic-3369d25729dea9e21facc7226aee3d5247fa0f3d8d4be4678aa9247fd064845f",
+      "baselineSha256": "7651ba378ac2fcd0dfc3c66fb101f7a7eed3ba39a612ec642b96e20702061f15",
+      "baselineBytes": 1007616,
+      "candidatePath": "fixtures/compare/chinook-candidate-3369d25729dea9e21facc7226aee3d5247fa0f3d8d4be4678aa9247fd064845f.sqlite",
+      "candidateSha256": "3369d25729dea9e21facc7226aee3d5247fa0f3d8d4be4678aa9247fd064845f",
+      "candidateBytes": 1007616
     }
   ]
 }

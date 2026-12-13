@@ -11,10 +11,13 @@ const { database } = Astro.props as { database: OVDBDatabase };
 const explore = exploreActions(databaseById.get(database.localId), postgresqlDataTugEditionId(database.localId));
 const sourceRecordsets = databaseById.get(database.localId)?.tables ?? [];
 const keyCount = database.recordsets.reduce((sum, recordset) => sum + recordset.foreignKeys.length, 0);
+// A database with its own subdomain keeps its main copy there; this page stays live but declares that copy canonical.
+const sourceDatabase = databaseById.get(database.localId);
+const canonicalUrl = sourceDatabase ? `https://${sourceDatabase.siteHost}/` : `/${database.localId}/`;
 const deploymentVerified = ovdbDeploymentVerified.get(database.localId) === true;
 ---
 
-<SiteLayout title={`${database.title} · OpenVaultDB`} description={database.description} canonical={`/${database.localId}/`}>
+<SiteLayout title={`${database.title} · OpenVaultDB`} description={database.description} canonical={canonicalUrl}>
   <section class="shell page-hero">
     <p class="eyebrow">OpenVaultDB database</p>
     <h1>{database.title}</h1>

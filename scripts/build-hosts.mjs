@@ -131,6 +131,7 @@ export async function buildHosts({ dist = join(root, 'dist'), output = join(root
   const runtime = JSON.parse(await readFile(join(root, 'src/data/generated/runtime.json'), 'utf8'));
   const ovdb = JSON.parse(await readFile(join(root, 'src/data/generated/ovdb.json'), 'utf8'));
   if (runtime.catalogueHost !== CATALOGUE_HOST) throw new Error(`Unexpected catalogue host ${runtime.catalogueHost}`);
+  const subdomainIds = new Set(index.databases.map((database) => database.id));
   const ovdbIds = ovdb.databases.map((database) => database.localId);
   const admittedOvdbIds = new Set(ovdb.server.databases.map((database) => database.localId));
   for (const id of ovdbIds) if (!/^[a-z][a-z0-9-]{0,39}$/.test(id)) throw new Error(`Unsafe OVDB id ${id}`);
@@ -162,8 +163,9 @@ export async function buildHosts({ dist = join(root, 'dist'), output = join(root
     await writeFile(join(dir, 'robots.txt'), robots(host));
     await writeFile(join(dir, 'sitemap.xml'), sitemap([
       `https://${host}/`, 'https://demodb.dev/corpus.json', 'https://demodb.dev/ovdb/', 'https://demodb.dev/ovdb/ovdb-server.json',
-      ...storageIds.map((id) => `https://demodb.dev/ovdb/db/${id}/`),
-      ...ovdbIds.map((id) => `https://demodb.dev/${id}/`),
+      // A database with its own subdomain has its main copy there (listed below); /<id>/ and /ovdb/db/<id>/ stay live but declare it canonical, so they are not listed.
+      ...storageIds.filter((id) => !subdomainIds.has(id)).map((id) => `https://demodb.dev/ovdb/db/${id}/`),
+      ...ovdbIds.filter((id) => !subdomainIds.has(id)).map((id) => `https://demodb.dev/${id}/`),
       ...[...admittedOvdbIds].flatMap((id) => [`https://demodb.dev/${id}/ovdb-database.json`, `https://demodb.dev/ovdb/db/${id}/ovdb-database.json`]),
       ...index.databases.map((database) => `https://${database.siteHost}/`),
     ]));

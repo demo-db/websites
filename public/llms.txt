@@ -1,0 +1,31 @@
+# DemoDB — Sample databases for developers
+
+> Explore open sample databases with reliable downloads, schema references, and machine-readable metadata.
+
+## Sample databases
+
+- [Chinook](https://chinook.demodb.dev/): A digital music store database for learning SQL, joins, and data tooling.
+- [Northwind](https://northwind.demodb.dev/): Microsoft's classic small-business sample database, converted to SQLite.
+- [Pubs](https://pubs.demodb.dev/): Microsoft's classic publishing sample database.
+- [Sakila](https://sakila.demodb.dev/): MySQL's sample video rental database.
+- [AdventureWorks OLTP](https://adventureworks.demodb.dev/): Microsoft AdventureWorks OLTP sample database.
+- [Employees (reduced subset)](https://employees.demodb.dev/): A reduced subset of the MySQL Employees sample.
+- [Shipping](https://shipping.demodb.dev/): Synthetic Northwind companion dataset.
+- [Shipping original logs](https://shipping-logs.demodb.dev/): Original immutable synthetic JSONL inGitDB collections.
+
+## Downloads
+
+- [Chinook downloads](https://chinook.demodb.dev/downloads/)
+- [Northwind downloads](https://northwind.demodb.dev/downloads/)
+- [Pubs downloads](https://pubs.demodb.dev/downloads/)
+- [Sakila downloads](https://sakila.demodb.dev/downloads/)
+- [AdventureWorks OLTP downloads](https://adventureworks.demodb.dev/downloads/)
+- [Employees (reduced subset) downloads](https://employees.demodb.dev/downloads/)
+- [Shipping downloads](https://shipping.demodb.dev/downloads/)
+- [Shipping original logs downloads](https://shipping-logs.demodb.dev/downloads/)
+
+## Machine-readable metadata and server
+
+- [Server and storage catalogue](https://demodb.dev/ovdb/): OpenVaultDB read-only server and storage editions
+- [Corpus index (JSON)](https://demodb.dev/corpus.json)
+- [Sitemap](https://demodb.dev/sitemap.xml)

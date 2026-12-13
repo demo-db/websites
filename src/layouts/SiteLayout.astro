@@ -11,7 +11,7 @@ interface Props { title: string; description: string; db?: Database; canonical?:
 const { title, description, db, canonical = Astro.url.pathname } = Astro.props;
 const catalogueUrl = `https://${catalogueHost}/`;
 const origin = db ? `https://${db.siteHost}` : `https://${catalogueHost}`;
-const canonicalUrl = `${origin}${canonical.startsWith('/') ? canonical : `/${canonical}`}`;
+const canonicalUrl = /^https:\/\//.test(canonical) ? canonical : `${origin}${canonical.startsWith('/') ? canonical : `/${canonical}`}`;
 ---
 <!doctype html>
 <html lang="en">
